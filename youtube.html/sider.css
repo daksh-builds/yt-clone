@@ -1,0 +1,34 @@
+.sider{
+  z-index: 100;
+  position: fixed;
+  top: 62px;
+  left: 0px;
+  bottom: 0px;
+  border-right-width:1px ;
+  background-color: white;
+border-right-color: rgb(226, 224, 224) ;
+border-right-style:solid ;  
+  width:72px;
+z-index: 120px;
+}
+.sidebar-link{
+height: 74px;
+margin-bottom: 1px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-family: Roboto, Arial;
+font-size: 10px;
+cursor: pointer;
+}
+.sidebar-link:hover{
+  background-color:rgb(235,235 , 235);
+}
+.sidebar-link img{
+height: 24px;  
+}
+.sidebar-link div{
+
+  padding-top:6px;
+}

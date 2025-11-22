@@ -1,0 +1,26 @@
+p{
+font-family: roboto;
+
+}
+.paise{
+font-size: 30px;
+margin-bottom: 0px;
+}
+.usd{
+  margin-left: 6px;
+font-size: 17px;
+color:rgb(100, 100, 100);
+margin-bottom: 0px;
+}
+.per{
+margin-top: 4px;
+color: green;
+
+}
+.hours{
+  color:rgb(100, 100, 100);
+}
+.red{
+color: rgb(198, 1, 1);
+
+}
